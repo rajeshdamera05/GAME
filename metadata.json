@@ -1,0 +1,8 @@
+{
+  "name": "GridNova Sudoku",
+  "description": "Train Your Mind. Master Every Grid. Play Classic, Mini 4x4, 6x6, Killer, and 16x16 Sudoku, 100-level Adventure Mode, Time Attack, Daily Challenges, and more by NovaPixel Games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

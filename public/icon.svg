@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="55%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#040C18"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="50%" stop-color="#287BFF"/>
+      <stop offset="100%" stop-color="#5B4BFF"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE29A"/>
+      <stop offset="50%" stop-color="#FFC857"/>
+      <stop offset="100%" stop-color="#E59819"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="url(#blueGrad)" stroke-opacity="0.35" stroke-width="6"/>
+
+  <!-- Subtle 3x3 Sudoku Grid Base -->
+  <g transform="translate(106,106)">
+    <rect x="0" y="0" width="300" height="300" rx="34" fill="#0B1C34" stroke="url(#blueGrad)" stroke-opacity="0.55" stroke-width="8"/>
+    <line x1="100" y1="12" x2="100" y2="288" stroke="#287BFF" stroke-opacity="0.28" stroke-width="5"/>
+    <line x1="200" y1="12" x2="200" y2="288" stroke="#287BFF" stroke-opacity="0.28" stroke-width="5"/>
+    <line x1="12" y1="100" x2="288" y2="100" stroke="#287BFF" stroke-opacity="0.28" stroke-width="5"/>
+    <line x1="12" y1="200" x2="288" y2="200" stroke="#287BFF" stroke-opacity="0.28" stroke-width="5"/>
+
+    <!-- Filled Accent Tiles -->
+    <rect x="14" y="14" width="76" height="76" rx="16" fill="#287BFF" fill-opacity="0.22"/>
+    <rect x="210" y="210" width="76" height="76" rx="16" fill="#00D9FF" fill-opacity="0.16"/>
+
+    <!-- Stylized Geometric G Integrated with the Grid -->
+    <path d="M 244 82 L 92 82 C 68 82 54 96 54 120 L 54 196 C 54 224 72 242 100 242 L 210 242 C 234 242 248 228 248 204 L 248 158 L 154 158"
+          fill="none" stroke="url(#blueGrad)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Metallic Gold Geometric Nova Star -->
+  <g transform="translate(362,148)">
+    <path d="M 0 -52 L 13 -13 L 52 0 L 13 13 L 0 52 L -13 13 L -52 0 L -13 -13 Z" fill="url(#goldGrad)"/>
+    <circle cx="0" cy="0" r="10" fill="#FFF8E1"/>
+  </g>
+</svg>
